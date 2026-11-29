@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 12 | 29 | 4 | 73 | 7 |
-| last60d | 2026-09-29 | 4 | 41 | 35 | 13 | 92 | 10 |
-| 90d | 2026-08-30 | 5 | 66 | 40 | 22 | 114 | 83 |
-| last180d | 2026-06-01 | 7 | 93 | 57 | 28 | 134 | 179 |
-| 360d | 2025-12-03 | 11 | 181 | 67 | 61 | 164 | 415 |
-| last720d | 2024-12-08 | 33 | 503 | 74 | 220 | 299 | 1488 |
+| 30d | 2026-10-30 | 1 | 12 | 29 | 3 | 73 | 2 |
+| last60d | 2026-09-30 | 4 | 40 | 35 | 13 | 92 | 8 |
+| 90d | 2026-08-31 | 5 | 65 | 40 | 22 | 111 | 73 |
+| last180d | 2026-06-02 | 7 | 92 | 57 | 28 | 134 | 175 |
+| 360d | 2025-12-04 | 11 | 181 | 67 | 61 | 164 | 405 |
+| last720d | 2024-12-09 | 33 | 503 | 74 | 219 | 299 | 1488 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ballerina-lang lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:33:23Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:14:27Z._
