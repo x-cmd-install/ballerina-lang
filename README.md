@@ -24,16 +24,6 @@ Total: **2,240,633** lines of code across **13470** files in the top 5 languages
 | Toml | 16,572 | 892 | 2,349 | 1620 |
 | Xml | 4,761 | 2,105 | 166 | 186 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.2 / 10**
-
-Lowest-scoring checks:
-
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/ballerina-platform/ballerina-lang>
@@ -51,18 +41,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 263 · **Merged PRs**: 22138 · **Open PRs**: 74 · **Closed issues**: 16956 · **Open issues**: 1664 · **Commits**: 127679
+- **Releases**: 263 · **Merged PRs**: 22138 · **Open PRs**: 76 · **Closed issues**: 16958 · **Open issues**: 1662 · **Commits**: 127679
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 12 | 29 | 3 | 73 | 2 |
-| last60d | 2026-10-01 | 4 | 39 | 35 | 13 | 92 | 8 |
-| 90d | 2026-09-01 | 5 | 63 | 40 | 21 | 111 | 73 |
-| last180d | 2026-06-03 | 7 | 90 | 56 | 28 | 134 | 175 |
-| 360d | 2025-12-05 | 11 | 178 | 67 | 59 | 164 | 405 |
-| last720d | 2024-12-10 | 33 | 499 | 74 | 218 | 298 | 1488 |
+| 30d | 2026-11-01 | 1 | 12 | 31 | 3 | 70 | 2 |
+| last60d | 2026-10-02 | 4 | 38 | 37 | 15 | 90 | 8 |
+| 90d | 2026-09-02 | 5 | 63 | 42 | 23 | 108 | 73 |
+| last180d | 2026-06-04 | 7 | 90 | 58 | 30 | 132 | 175 |
+| 360d | 2025-12-06 | 11 | 178 | 69 | 61 | 162 | 405 |
+| last720d | 2024-12-11 | 33 | 498 | 76 | 219 | 296 | 1486 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for ballerina-lang lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:57:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:39:53Z._

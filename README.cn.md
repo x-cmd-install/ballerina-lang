@@ -24,16 +24,6 @@ x install ballerina-lang
 | Toml | 16,572 | 892 | 2,349 | 1620 |
 | Xml | 4,761 | 2,105 | 166 | 186 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **6.2 / 10**
-
-评分最低的几项:
-
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/ballerina-platform/ballerina-lang>
@@ -51,18 +41,18 @@ x install ballerina-lang
 
 ## 累计统计
 
-- **发布数**: 263 · **已合并 PR**: 22138 · **开放 PR**: 74 · **已关闭 issue**: 16956 · **开放 issue**: 1664 · **提交数**: 127679
+- **发布数**: 263 · **已合并 PR**: 22138 · **开放 PR**: 76 · **已关闭 issue**: 16958 · **开放 issue**: 1662 · **提交数**: 127679
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 12 | 29 | 3 | 73 | 2 |
-| last60d | 2026-10-01 | 4 | 39 | 35 | 13 | 92 | 8 |
-| 90d | 2026-09-01 | 5 | 63 | 40 | 21 | 111 | 73 |
-| last180d | 2026-06-03 | 7 | 90 | 56 | 28 | 134 | 175 |
-| 360d | 2025-12-05 | 11 | 178 | 67 | 59 | 164 | 405 |
-| last720d | 2024-12-10 | 33 | 499 | 74 | 218 | 298 | 1488 |
+| 30d | 2026-11-01 | 1 | 12 | 31 | 3 | 70 | 2 |
+| last60d | 2026-10-02 | 4 | 38 | 37 | 15 | 90 | 8 |
+| 90d | 2026-09-02 | 5 | 63 | 42 | 23 | 108 | 73 |
+| last180d | 2026-06-04 | 7 | 90 | 58 | 30 | 132 | 175 |
+| 360d | 2025-12-06 | 11 | 178 | 69 | 61 | 162 | 405 |
+| last720d | 2024-12-11 | 33 | 498 | 76 | 219 | 296 | 1486 |
 
 ## 改进这些数据
 
@@ -73,4 +63,4 @@ ballerina-lang 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:57:41Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:39:54Z._
