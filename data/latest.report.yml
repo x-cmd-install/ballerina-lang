@@ -7,7 +7,7 @@ about:
   latestVersion: "v2201.14.2"
   latestRelease: "v2201.14.2"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:37:19Z
+  collectedAt: 2026-12-02T23:39:53Z
 timeline:
   created: 2016-11-16
   lastCommit: 2026-11-17
@@ -17,11 +17,11 @@ timeline:
 popularity:
   star: 3879
   watcher: 154
-  fork: 843
+  fork: 845
   release: 263
-  contributor: 376
-  pullRequest: 25270
-  issue: 18620
+  contributor: 377
+  pullRequest: 25271
+  issue: 18632
 language:
   Ballerina: 127845072
   Java: 39836034
@@ -34,63 +34,63 @@ language:
 totalBytes: 168608478
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 1
     mergedPR: 12
     openPR: 31
-    closedIssue: 3
-    openIssue: 70
+    closedIssue: 2
+    openIssue: 81
     commit: 2
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 4
-    mergedPR: 38
+    mergedPR: 39
     openPR: 37
     closedIssue: 15
-    openIssue: 90
+    openIssue: 102
     commit: 8
   last90d:
-    since: 2026-09-02
-    release: 5
-    mergedPR: 63
-    openPR: 42
+    since: 2026-09-03
+    release: 4
+    mergedPR: 64
+    openPR: 41
     closedIssue: 23
-    openIssue: 108
+    openIssue: 120
     commit: 73
   last180d:
-    since: 2026-06-04
-    release: 7
-    mergedPR: 90
+    since: 2026-06-05
+    release: 6
+    mergedPR: 91
     openPR: 58
     closedIssue: 30
-    openIssue: 132
+    openIssue: 144
     commit: 175
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 11
-    mergedPR: 178
+    mergedPR: 179
     openPR: 69
     closedIssue: 61
-    openIssue: 162
+    openIssue: 174
     commit: 405
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 33
     mergedPR: 498
     openPR: 76
     closedIssue: 219
-    openIssue: 296
+    openIssue: 306
     commit: 1486
 total:
   release: 263
-  mergedPR: 22138
+  mergedPR: 22139
   openPR: 76
   closedIssue: 16958
-  openIssue: 1662
+  openIssue: 1674
   commit: 127679
 ---
 path: /home/runner/.x-repo/github.com/ballerina-platform/ballerina-lang
-collectedAt: 2026-12-01T18:39:37Z
+collectedAt: 2026-12-02T23:42:03Z
 loc:
   Json:
     code: 1528382
