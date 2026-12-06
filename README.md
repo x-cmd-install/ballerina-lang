@@ -47,12 +47,12 @@ Total: **2,240,633** lines of code across **13470** files in the top 5 languages
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 5 | 30 | 1 | 71 | 2 |
-| last60d | 2026-10-06 | 4 | 32 | 39 | 13 | 106 | 8 |
-| 90d | 2026-09-06 | 4 | 64 | 43 | 23 | 123 | 73 |
-| last180d | 2026-06-08 | 6 | 91 | 59 | 30 | 149 | 175 |
-| 360d | 2025-12-10 | 11 | 177 | 71 | 60 | 179 | 405 |
-| last720d | 2024-12-15 | 33 | 496 | 78 | 219 | 311 | 1484 |
+| 30d | 2026-11-06 | 1 | 4 | 27 | 1 | 66 | 2 |
+| last60d | 2026-10-07 | 4 | 28 | 39 | 12 | 105 | 7 |
+| 90d | 2026-09-07 | 4 | 64 | 43 | 23 | 123 | 62 |
+| last180d | 2026-06-09 | 6 | 89 | 59 | 29 | 148 | 169 |
+| 360d | 2025-12-11 | 11 | 177 | 71 | 60 | 178 | 402 |
+| last720d | 2024-12-16 | 33 | 495 | 78 | 219 | 311 | 1484 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ballerina-lang lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:28:05Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:02:08Z._
