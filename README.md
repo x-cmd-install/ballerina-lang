@@ -14,14 +14,14 @@ x install ballerina-lang
 
 ## Code insight
 
-Total: **2,241,266** lines of code across **13475** files in the top 5 languages.
+Total: **2,241,341** lines of code across **13480** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 1,528,382 | 0 | 21 | 5466 |
-| Java | 667,732 | 188,474 | 117,239 | 6198 |
+| Java | 667,781 | 188,511 | 117,250 | 6199 |
 | JavaScript | 19,215 | 220 | 1,190 | 4 |
-| Toml | 16,576 | 892 | 2,349 | 1621 |
+| Toml | 16,602 | 892 | 2,351 | 1625 |
 | Xml | 4,762 | 2,105 | 166 | 186 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2201.14.2` (2026-11-11)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 3,883 · **Forks**: 845 · **Open issues**: 18,662 · **Contributors**: 380
+- **Stars**: 3,883 · **Forks**: 844 · **Open issues**: 18,662 · **Contributors**: 380
 
 ## Totals (cumulative)
 
-- **Releases**: 263 · **Merged PRs**: 22140 · **Open PRs**: 76 · **Closed issues**: 16981 · **Open issues**: 1681 · **Commits**: 127769
+- **Releases**: 263 · **Merged PRs**: 22143 · **Open PRs**: 73 · **Closed issues**: 16983 · **Open issues**: 1679 · **Commits**: 127771
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 3 | 22 | 23 | 60 | 4 |
-| last60d | 2026-10-14 | 1 | 22 | 36 | 32 | 101 | 55 |
-| 90d | 2026-09-14 | 4 | 62 | 40 | 45 | 119 | 131 |
-| last180d | 2026-06-16 | 6 | 90 | 57 | 52 | 150 | 253 |
-| 360d | 2025-12-18 | 11 | 175 | 69 | 82 | 180 | 493 |
-| last720d | 2024-12-23 | 33 | 491 | 76 | 240 | 311 | 1555 |
+| 30d | 2026-11-14 | 0 | 6 | 19 | 25 | 58 | 6 |
+| last60d | 2026-10-15 | 1 | 24 | 32 | 33 | 99 | 57 |
+| 90d | 2026-09-15 | 4 | 62 | 37 | 46 | 116 | 133 |
+| last180d | 2026-06-17 | 6 | 92 | 54 | 54 | 148 | 255 |
+| 360d | 2025-12-19 | 11 | 177 | 66 | 84 | 178 | 495 |
+| last720d | 2024-12-24 | 33 | 494 | 73 | 242 | 309 | 1557 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ballerina-lang lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:16:44Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:31:17Z._
