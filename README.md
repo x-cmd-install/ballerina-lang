@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2201.14.2` (2026-11-11)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 3,884 · **Forks**: 847 · **Open issues**: 18,682 · **Contributors**: 380
+- **Stars**: 3,884 · **Forks**: 847 · **Open issues**: 18,682 · **Contributors**: 381
 
 ## Totals (cumulative)
 
-- **Releases**: 263 · **Merged PRs**: 22144 · **Open PRs**: 79 · **Closed issues**: 16984 · **Open issues**: 1698 · **Commits**: 127771
+- **Releases**: 263 · **Merged PRs**: 22150 · **Open PRs**: 73 · **Closed issues**: 16984 · **Open issues**: 1698 · **Commits**: 127773
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 3 | 16 | 14 | 55 | 2 |
-| last60d | 2026-10-25 | 1 | 24 | 36 | 29 | 112 | 55 |
-| 90d | 2026-09-25 | 4 | 49 | 42 | 40 | 127 | 104 |
-| last180d | 2026-06-27 | 6 | 90 | 60 | 53 | 163 | 247 |
-| 360d | 2025-12-29 | 11 | 178 | 72 | 83 | 198 | 495 |
-| last720d | 2025-01-03 | 32 | 492 | 79 | 240 | 327 | 1554 |
+| 30d | 2026-11-25 | 0 | 2 | 13 | 14 | 51 | 3 |
+| last60d | 2026-10-26 | 1 | 26 | 32 | 29 | 112 | 56 |
+| 90d | 2026-09-26 | 4 | 54 | 37 | 40 | 127 | 105 |
+| last180d | 2026-06-28 | 6 | 96 | 54 | 53 | 163 | 249 |
+| 360d | 2025-12-30 | 11 | 184 | 66 | 83 | 198 | 497 |
+| last720d | 2025-01-04 | 32 | 498 | 73 | 240 | 327 | 1554 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ballerina-lang lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:15:52Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:23:08Z._
