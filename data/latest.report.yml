@@ -7,7 +7,7 @@ about:
   latestVersion: "v2201.14.2"
   latestRelease: "v2201.14.2"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T07:21:31Z
+  collectedAt: 2026-12-26T06:50:54Z
 timeline:
   created: 2016-11-16
   lastCommit: 2026-12-25
@@ -20,8 +20,8 @@ popularity:
   fork: 847
   release: 263
   contributor: 381
-  pullRequest: 25282
-  issue: 18682
+  pullRequest: 25283
+  issue: 18685
 language:
   Ballerina: 127854746
   Java: 39881019
@@ -34,63 +34,63 @@ language:
 totalBytes: 168663137
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 0
-    mergedPR: 2
+    mergedPR: 0
     openPR: 13
     closedIssue: 14
     openIssue: 51
     commit: 3
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 1
     mergedPR: 26
-    openPR: 32
+    openPR: 33
     closedIssue: 29
-    openIssue: 112
+    openIssue: 115
     commit: 56
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 4
     mergedPR: 54
-    openPR: 37
+    openPR: 38
     closedIssue: 40
-    openIssue: 127
+    openIssue: 130
     commit: 105
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 6
     mergedPR: 96
-    openPR: 54
+    openPR: 55
     closedIssue: 53
-    openIssue: 163
+    openIssue: 166
     commit: 249
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 11
     mergedPR: 184
-    openPR: 66
+    openPR: 67
     closedIssue: 83
-    openIssue: 198
+    openIssue: 201
     commit: 497
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 32
     mergedPR: 498
-    openPR: 73
+    openPR: 74
     closedIssue: 240
-    openIssue: 327
+    openIssue: 330
     commit: 1554
 total:
   release: 263
   mergedPR: 22150
-  openPR: 73
+  openPR: 74
   closedIssue: 16984
-  openIssue: 1698
+  openIssue: 1701
   commit: 127773
 ---
 path: /home/runner/.x-repo/github.com/ballerina-platform/ballerina-lang
-collectedAt: 2026-12-25T07:22:58Z
+collectedAt: 2026-12-26T06:52:47Z
 loc:
   Json:
     code: 1528382
