@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,884 · **Forks**: 847 · **Open issues**: 18,685 · **Contributors**: 381
+- **Stars**: 3,885 · **Forks**: 847 · **Open issues**: 18,685 · **Contributors**: 381
 
 ## Totals (cumulative)
 
-- **Releases**: 263 · **Merged PRs**: 22150 · **Open PRs**: 74 · **Closed issues**: 16984 · **Open issues**: 1701 · **Commits**: 127773
+- **Releases**: 263 · **Merged PRs**: 22151 · **Open PRs**: 73 · **Closed issues**: 16984 · **Open issues**: 1701 · **Commits**: 127773
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 13 | 14 | 51 | 3 |
-| last60d | 2026-10-29 | 1 | 22 | 32 | 28 | 114 | 41 |
-| 90d | 2026-09-29 | 4 | 52 | 37 | 40 | 130 | 92 |
-| last180d | 2026-07-01 | 6 | 96 | 53 | 53 | 166 | 242 |
-| 360d | 2026-01-02 | 11 | 184 | 67 | 83 | 201 | 495 |
-| last720d | 2025-01-07 | 32 | 497 | 74 | 239 | 330 | 1552 |
+| 30d | 2026-11-29 | 0 | 0 | 13 | 14 | 51 | 3 |
+| last60d | 2026-10-30 | 1 | 23 | 31 | 27 | 114 | 41 |
+| 90d | 2026-09-30 | 4 | 52 | 36 | 40 | 130 | 92 |
+| last180d | 2026-07-02 | 6 | 96 | 52 | 52 | 166 | 242 |
+| 360d | 2026-01-03 | 11 | 185 | 66 | 83 | 201 | 495 |
+| last720d | 2025-01-08 | 32 | 495 | 73 | 237 | 329 | 1548 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ballerina-lang lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:38:42Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:21:43Z._
