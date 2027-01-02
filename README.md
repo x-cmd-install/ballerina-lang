@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,885 · **Forks**: 848 · **Open issues**: 18,699 · **Contributors**: 381
+- **Stars**: 3,886 · **Forks**: 848 · **Open issues**: 18,699 · **Contributors**: 381
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 13 | 2 | 65 | 3 |
-| last60d | 2026-11-02 | 1 | 22 | 34 | 26 | 124 | 41 |
-| 90d | 2026-10-03 | 4 | 50 | 39 | 40 | 144 | 92 |
-| last180d | 2026-07-05 | 6 | 96 | 55 | 51 | 180 | 242 |
-| 360d | 2026-01-06 | 11 | 185 | 69 | 82 | 214 | 495 |
-| last720d | 2025-01-11 | 32 | 491 | 76 | 237 | 342 | 1531 |
+| 30d | 2026-12-03 | 0 | 0 | 12 | 2 | 62 | 3 |
+| last60d | 2026-11-03 | 1 | 20 | 34 | 26 | 123 | 41 |
+| 90d | 2026-10-04 | 4 | 50 | 39 | 40 | 144 | 92 |
+| last180d | 2026-07-06 | 6 | 96 | 54 | 51 | 178 | 242 |
+| 360d | 2026-01-07 | 11 | 183 | 69 | 81 | 214 | 495 |
+| last720d | 2025-01-12 | 32 | 491 | 76 | 237 | 342 | 1531 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ballerina-lang lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:53:27Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:38:00Z._
